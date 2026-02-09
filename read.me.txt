@@ -1,0 +1,62 @@
+# SQL Injection Vulnerability Scanner (GUI-Based)
+
+## 📌 Overview
+This project is a **Python-based SQL Injection Scanner** with a **Graphical User Interface (GUI)** built using **Tkinter**.  
+It is designed for **educational and authorized security testing** to identify potential SQL Injection vulnerabilities in web applications using predefined payloads.
+
+The tool sends crafted SQL injection payloads to a target URL and analyzes the server responses for common SQL error messages.
+
+---
+
+## 🎯 Objectives
+- Understand how **SQL Injection attacks** work
+- Learn **basic vulnerability scanning techniques**
+- Practice **secure coding and ethical hacking concepts**
+- Build a **GUI-based cybersecurity tool** for academic use
+
+---
+
+## 🛠️ Technologies Used
+- **Python 3**
+- **Requests** (HTTP requests)
+- **Tkinter** (GUI)
+- **Logging module**
+- **VS Code**
+
+---
+
+## ⚙️ Features
+- Simple and user-friendly GUI
+- Uses common SQL Injection payloads
+- Detects possible SQL errors in responses
+- Logs scan results (INFO / WARNING / ERROR)
+- Timeout handling for unresponsive targets
+
+---
+
+## 🖥️ How It Works
+1. User enters the target URL
+2. Tool appends SQL injection payloads to the URL
+3. Sends HTTP GET requests
+4. Analyzes the response for SQL-related error messages
+5. Displays results in the GUI output window
+
+---
+
+## 🚀 Installation & Setup
+
+### 1️⃣ Clone the Repository
+```bash
+https://github.com/Guru-hub62/SQL-INJECTION-VULNERABILTY-SCANNER-.git
+
+2️⃣ Install Required Modules
+pip install requests
+
+3️⃣ Tkinter Installation (Linux Only)
+sudo apt install python3-tk -y
+
+
+(Tkinter is pre-installed on Windows)
+
+▶️ How to Run
+python sql_injection_scanner.py
